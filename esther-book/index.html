@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QB7F62DNB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9QB7F62DNB');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Esther Takes the Stage: a Purim play picture book for children</title>
+<meta name="description" content="The story of Esther, staged by children in a palace in 13th-century Granada. A 24-page picture book for ages 5 to 8 by Ephraim Kalish.">
+<link rel="canonical" href="https://torah-art.github.io/esther-book/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TORAART">
+<meta property="og:title" content="Esther Takes the Stage: A Purim Play">
+<meta property="og:description" content="The story of Esther, staged by children in a palace in 13th-century Granada. A picture book for ages 5 to 8.">
+<meta property="og:url" content="https://torah-art.github.io/esther-book/">
+<meta property="og:image" content="https://torah-art.github.io/esther-book/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#7d0f14">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"Esther Takes the Stage. A Purim Play","author":{"@type":"Person","name":"Ephraim Kalish","sameAs":["https://www.facebook.com/ephraimeduard.kalish/"]},"inLanguage":"en","numberOfPages":24,"bookFormat":"https://schema.org/Hardcover","audience":{"@type":"PeopleAudience","suggestedMinAge":5,"suggestedMaxAge":8},"image":"https://torah-art.github.io/esther-book/assets/img/cover.jpg","url":"https://torah-art.github.io/esther-book/"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#9e1219; --red-deep:#5e0a0e; --gold:#e6b437; --gold-soft:#f6e3b0;
+  --blue:#24407e; --blue-deep:#16284f; --cream:#fbf5e8; --ink:#2a1d14; --muted:#6c5a4a;
+  --serif:"EB Garamond",Georgia,serif; --sans:"Hanken Grotesk",system-ui,sans-serif;
+  --r:14px; --w:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--sans)}
+img{max-width:100%;display:block}
+a{color:var(--red)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,6vw,40px)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 40px,var(--w));margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--red-deep);color:#fff;transition:transform .25s}
+header.hide{transform:translateY(-100%)}
+.bar{display:flex;align-items:center;gap:16px;height:58px}
+.logo{color:#fff;text-decoration:none;font:600 21px/1 var(--serif);letter-spacing:.01em;white-space:nowrap}
+.logo span{color:var(--gold)}
+.nav{display:flex;gap:20px;margin-left:auto}
+.nav a{color:#f3dcdc;text-decoration:none;font-size:15px}
+.nav a:hover{color:#fff}
+.btn{display:inline-block;background:var(--gold);color:var(--red-deep);font:700 15px/1 var(--sans);padding:12px 20px;border-radius:99px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#f2c650}
+.btn--ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.bar .btn{padding:10px 16px;font-size:14px;white-space:nowrap}
+@media (max-width:760px){.nav{display:none}.bar .btn{margin-left:auto}}
+@media (max-width:420px){.logo{font-size:18px}.bar .btn{padding:9px 13px}}
+
+/* hero: the curtain opens on the cover */
+.hero{background:radial-gradient(ellipse at 50% 0,#8e1218,#3e0609 75%);color:#fff;padding:28px 0 0;overflow:hidden}
+.hero__grid{display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
+.stage{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.45);aspect-ratio:1/1;max-width:560px;margin-inline:auto;width:100%}
+.stage img{width:100%;height:100%;object-fit:cover}
+.stage::before,.stage::after{content:"";position:absolute;top:0;bottom:0;width:51%;z-index:2;
+  background:repeating-linear-gradient(90deg,#6d0a10 0 14px,#a5161e 14px 30px,#7c0c12 30px 44px);
+  box-shadow:inset 0 -40px 40px rgba(0,0,0,.35);transition:transform 1.6s cubic-bezier(.7,0,.2,1) .35s}
+.stage::before{left:0;border-right:3px solid var(--gold)}
+.stage::after{right:0;border-left:3px solid var(--gold)}
+.opened .stage::before{transform:translateX(-101%)}
+.opened .stage::after{transform:translateX(101%)}
+@media (prefers-reduced-motion:reduce){.stage::before,.stage::after{display:none}}
+.hero__txt{text-align:center;padding-bottom:6px}
+.kicker{font:600 13px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.hero h1{font-size:clamp(34px,8vw,58px);margin-bottom:12px}
+.hero h1 small{display:block;font-size:.5em;color:var(--gold-soft);font-weight:500;margin-top:6px}
+.hero p{color:#f3dede;max-width:34em;margin-inline:auto}
+.hero .acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+@media (min-width:900px){.hero{padding:48px 0 0}.hero__grid{grid-template-columns:1.05fr 1fr;gap:48px}.hero__txt{text-align:left}.hero p{margin-inline:0}.hero .acts{justify-content:flex-start}}
+.ornament{height:46px;background:url(assets/img/ornament.jpg) center/auto 100% repeat-x;margin-top:34px}
+
+/* sections */
+section{padding:52px 0}
+.lead{font:500 clamp(21px,4.6vw,27px)/1.4 var(--serif);max-width:30em}
+.two{display:grid;gap:28px;align-items:center}
+@media (min-width:860px){.two{grid-template-columns:1fr 1fr;gap:48px}.two--rev>:first-child{order:2}}
+.pic{border-radius:var(--r);overflow:hidden;box-shadow:0 10px 30px rgba(60,20,10,.18)}
+.pic img{width:100%;height:100%;object-fit:cover}
+
+.backdrop{background:var(--blue-deep);color:#fff}
+.backdrop .lead{color:var(--gold-soft)}
+.backdrop p{color:#dfe5f3}
+
+.cast-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.cast-list li{background:#fff;border-radius:var(--r);padding:14px 18px;border-left:5px solid var(--gold)}
+.cast-list b{font:600 20px/1.2 var(--serif);display:block;color:var(--red-deep)}
+.cast-list span{color:var(--muted);font-size:16px}
+.cast .pic{max-width:340px;margin-inline:auto;aspect-ratio:700/1300}
+@media (max-width:859px){.cast .pic{max-width:300px}}
+
+/* spreads */
+.inside{background:#fff}
+.spreads{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-top:20px}
+.spread{flex:0 0 min(88%,640px);scroll-snap-align:start}
+.spread__ph{aspect-ratio:2/1;border:2px dashed #d7c3a6;border-radius:var(--r);display:grid;place-items:center;color:var(--muted);background:var(--cream);font-size:15px;text-align:center;padding:12px}
+.spread figcaption{font-size:15px;color:var(--muted);margin-top:8px}
+.hint{font-size:14px;color:var(--muted)}
+
+/* parents */
+.cards{display:grid;gap:16px;margin-top:22px}
+@media (min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border-radius:var(--r);padding:22px;border-top:5px solid var(--red)}
+.card p:last-child{margin:0}
+
+/* edition */
+.edition{background:var(--red-deep);color:#fff}
+.edition .pic{max-width:420px;margin-inline:auto}
+.specs{list-style:none;padding:0;margin:0 0 22px}
+.specs li{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.18);display:flex;justify-content:space-between;gap:16px}
+.specs li span:first-child{color:#e9c4c4}
+.price{font:600 34px/1 var(--serif);color:var(--gold);margin-bottom:16px}
+
+/* faq */
+.qa details{background:#fff;border-radius:var(--r);margin-bottom:10px;padding:0 18px}
+.qa summary{cursor:pointer;padding:16px 0;font-weight:600;list-style:none;position:relative;padding-right:28px}
+.qa summary::after{content:"+";position:absolute;right:0;top:12px;font-size:24px;color:var(--red)}
+.qa details[open] summary::after{content:"\2212"}
+.qa details p{padding-bottom:12px}
+
+/* author */
+.author{display:grid;gap:20px;align-items:center}
+@media (min-width:760px){.author{grid-template-columns:180px 1fr;gap:36px}}
+.author img{width:180px;height:180px;border-radius:50%;object-fit:cover}
+.links{display:flex;flex-wrap:wrap;gap:8px 22px}
+
+/* footer + form */
+footer{background:var(--blue-deep);color:#dfe5f3;padding:52px 0 30px}
+footer h2{color:#fff}
+.cform{max-width:560px;display:grid;gap:8px}
+.cform label{font-size:14px;color:#b9c4dc;margin-top:6px}
+.cform input,.cform textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1px solid #42557f;background:#0f1d3b;color:#fff}
+.cform textarea{min-height:130px;resize:vertical}
+.cform button{justify-self:start;margin-top:10px}
+.cform__hp{display:none}
+.cform__status{min-height:1.4em;color:var(--gold)}
+.fcols{display:grid;gap:26px;margin-top:44px;padding-top:30px;border-top:1px solid #33456c}
+@media (min-width:760px){.fcols{grid-template-columns:repeat(3,1fr)}}
+.fcols h3{font:600 15px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fcols ul{list-style:none;padding:0;margin:0}
+.fcols li{margin:7px 0}
+.fcols a{color:#dfe5f3;text-decoration:none}
+.fcols a:hover{color:#fff;text-decoration:underline}
+.legal{margin-top:30px;font-size:14px;color:#8f9bb8}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Esther <span>Takes the Stage</span></a>
+    <nav class="nav" aria-label="Main"><a href="#play">The play</a><a href="#inside">Inside</a><a href="#parents">For parents</a><a href="#author">Author</a></nav>
+    <a class="btn" href="#edition">Order</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero__grid">
+    <div class="stage"><img src="assets/img/cover.jpg" alt="The cover: child actors in costume peek out from behind a red stage curtain, under the title Esther Takes the Stage, A Purim Play" width="1200" height="1200" fetchpriority="high"></div>
+    <div class="hero__txt">
+      <div class="kicker">A picture book for ages 5 to 8</div>
+      <h1 id="h1">Esther Takes the Stage<small>A Purim Play</small></h1>
+      <p>In a palace in Granada, seven hundred years ago, children put on the story of Queen Esther. Read the play with them, scene by scene.</p>
+      <div class="acts"><a class="btn" href="#edition">Order the book</a><a class="btn btn--ghost" href="#inside">Look inside</a></div>
+    </div>
+  </div>
+  <div class="ornament" aria-hidden="true"></div>
+</section>
+
+<section aria-label="About the story">
+  <div class="wrap">
+    <p class="lead">Sometimes all seems lost. It feels like evil is stronger than good and there’s no way to escape what’s coming. Then one day, everything can turn around! Fear turns to joy, tears give way to laughter, and the one who plotted evil is himself defeated.</p>
+    <p>This is the story of Esther, told in the Bible and read aloud every year on Purim.</p>
+  </div>
+</section>
+
+<section class="backdrop" id="play" aria-labelledby="play-h">
+  <div class="wrap two">
+    <div class="pic"><img src="assets/img/granada.jpg" alt="The painted backdrop of the play: the palace fortress of Granada with cypress trees and snowy mountains behind" loading="lazy" width="1600" height="1108"></div>
+    <div>
+      <h2 id="play-h">The stage: Granada, the thirteenth century</h2>
+      <p class="lead">A rich Jewish courtier opens his palace for a Purim play.</p>
+      <p>The actors are children. His niece plays Queen Esther, his son plays Mordechai. Tailors sew the costumes from costly fabrics, the best painters make the scenery, and jewelers bring real gold for the crowns.</p>
+      <p>The book follows the play from the first scene to the last, and the reader watches it from the front row.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cast" aria-labelledby="cast-h">
+  <div class="wrap two two--rev">
+    <div class="pic"><img src="assets/img/cast.jpg" alt="Three of the actors peek out from behind the curtain: the courtier in a blue turban, a boy with a painted beard as Mordechai, and a girl in a gold crown as Esther" loading="lazy" width="700" height="1300"></div>
+    <div>
+      <h2 id="cast-h">The cast</h2>
+      <ul class="cast-list">
+        <li><b>Esther</b><span>A Jewish girl who becomes queen and saves her people</span></li>
+        <li><b>Mordechai</b><span>Esther's cousin, who will not bow to Haman</span></li>
+        <li><b>King Achashverosh</b><span>The king of Persia, ruler of 127 provinces</span></li>
+        <li><b>Haman</b><span>The king's minister, who plots against the Jews</span></li>
+        <li><b>The courtier</b><span>The host of the play, watching from behind the curtain</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="inside" id="inside" aria-labelledby="inside-h">
+  <div class="wrap">
+    <h2 id="inside-h">Inside the book</h2>
+    <p>Each spread is one scene of the play, with a large picture and a few lines to read aloud.</p>
+    <div class="spreads">
+      <figure class="spread"><div class="spread__ph">Spread 1 · coming soon</div><figcaption>Act I</figcaption></figure>
+      <figure class="spread"><div class="spread__ph">Spread 2 · coming soon</div><figcaption>Act II</figcaption></figure>
+      <figure class="spread"><div class="spread__ph">Spread 3 · coming soon</div><figcaption>Act III</figcaption></figure>
+      <figure class="spread"><div class="spread__ph">Spread 4 · coming soon</div><figcaption>Act IV</figcaption></figure>
+    </div>
+    <p class="hint">Swipe sideways to see more scenes.</p>
+  </div>
+</section>
+
+<section id="parents" aria-labelledby="parents-h">
+  <div class="wrap">
+    <h2 id="parents-h">For parents</h2>
+    <div class="cards">
+      <div class="card"><h3>What is Purim?</h3><p>A Jewish holiday that remembers how Queen Esther saved the Jews of the Persian Empire, as told in the Book of Esther. On Purim the story is read aloud, children dress up, and families share food and gifts.</p></div>
+      <div class="card"><h3>Why a play?</h3><p>For centuries Jewish communities have acted out the Esther story on Purim. Such a play is called a Purimshpil. This book shows one such performance, so children can see the story and act it out themselves.</p></div>
+      <div class="card"><h3>Reading together</h3><p>The book is made for reading aloud to children aged 5 to 8. Each spread has no more than fifty words, and the pictures carry the story.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="edition" id="edition" aria-labelledby="edition-h">
+  <div class="wrap two">
+    <div class="pic"><img src="assets/img/cover.jpg" alt="The book cover" loading="lazy" width="1200" height="1200"></div>
+    <div>
+      <h2 id="edition-h">The book</h2>
+      <ul class="specs">
+        <li><span>Format</span><span>Hardcover, square</span></li>
+        <li><span>Pages</span><span>24, in full colour</span></li>
+        <li><span>Age</span><span>5 to 8</span></li>
+        <li><span>Language</span><span>English</span></li>
+      </ul>
+      <div class="price">Coming soon</div>
+      <a class="btn" href="https://amendesignshop.etsy.com/">Visit the Etsy shop</a>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="faq-h">
+  <div class="wrap qa">
+    <h2 id="faq-h">Questions about the book</h2>
+    <details><summary>Do we need to know Hebrew or Jewish tradition?</summary><p>No. The book is in English and tells the story plainly. A short note for parents explains Purim.</p></details>
+    <details><summary>Is the book only for Jewish families?</summary><p>No. Esther is a book of the Bible, and the story is shared by Jewish and Christian readers alike.</p></details>
+    <details><summary>Is it a good Purim gift?</summary><p>Yes. Order a few weeks before the holiday, because the book is printed to order.</p></details>
+    <details><summary>Where do I buy it?</summary><p>On Etsy, in my shop AmendesignShop. Questions about an order already placed are best sent through Etsy messages.</p></details>
+    <details><summary>Can I order several copies or a signed copy?</summary><p>Yes. For a school, a synagogue, a church or a bookshop, or for a signed copy, <a href="#contact-author">write to the author</a>.</p></details>
+  </div>
+</section>
+
+<section id="author" aria-labelledby="author-h">
+  <div class="wrap author">
+    <img src="../bezalel-book/assets/img/author.jpg" alt="Portrait of Ephraim Kalish" loading="lazy" width="180" height="180">
+    <div>
+      <h2 id="author-h">Ephraim Kalish</h2>
+      <p>Ephraim Kalish is an Israeli artist, author, and the filmmaker behind the TORAART project. He writes and designs books on biblical stories for adults and children.</p>
+      <p class="links"><a href="#contact-author">Write to the author</a><a href="https://www.facebook.com/ephraimeduard.kalish/">Facebook</a><a href="../books/index.html">Other books</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <form class="cform" id="contact-author" action="https://api.web3forms.com/submit" method="POST" aria-labelledby="cform-h">
+      <h2 id="cform-h">Write to the author</h2>
+      <p>Bulk orders, signed copies, readings at schools, or a question about the book.</p>
+      <input type="hidden" name="access_key" value="8d25d1c4-dab2-4e80-a733-ff04fc5ea946">
+      <input type="hidden" name="subject" value="Esther book: message from the website">
+      <input type="hidden" name="from_name" value="Esther book website">
+      <input type="checkbox" name="botcheck" class="cform__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label for="cf-name">Your name</label><input id="cf-name" name="name" type="text" required autocomplete="name">
+      <label for="cf-email">Your email</label><input id="cf-email" name="email" type="email" required autocomplete="email">
+      <label for="cf-msg">Message</label><textarea id="cf-msg" name="message" required></textarea>
+      <button class="btn" type="submit">Send</button>
+      <p class="cform__status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="fcols">
+      <div><h3>This book</h3><ul><li><a href="#play">The play</a></li><li><a href="#inside">Inside the book</a></li><li><a href="#parents">For parents</a></li><li><a href="#edition">Order</a></li></ul></div>
+      <div><h3>More by Ephraim Kalish</h3><ul><li><a href="../bezalel-book/index.html">Bezalel. The Mystery of the Artist's Lineage</a></li><li><a href="../yuval-book/index.html">Rediscovering the God-Called Artist</a></li><li><a href="../books/index.html">All books</a></li><li><a href="https://amendesignshop.etsy.com/">My Etsy Studio</a></li></ul></div>
+      <div><h3>TORAART</h3><ul><li><a href="../index.html">Home</a></li><li><a href="../about/index.html">About the author</a></li><li><a href="https://www.facebook.com/ephraimeduard.kalish/">Facebook</a></li></ul></div>
+    </div>
+    <p class="legal">© 2026 Ephraim Kalish</p>
+  </div>
+</footer>
+
+<script>
+requestAnimationFrame(function(){setTimeout(function(){document.body.classList.add('opened')},60)});
+(function(){var h=document.querySelector('header'),y=scrollY;addEventListener('scroll',function(){var n=scrollY;if(n>y+4&&n>120)h.classList.add('hide');else if(n<y-1)h.classList.remove('hide');y=n},{passive:true})})();
+(function(){var f=document.getElementById('contact-author'),s=f.querySelector('.cform__status');f.addEventListener('submit',function(e){e.preventDefault();s.textContent='Sending…';
+fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){if(d.success){s.textContent='Thank you. Your message has been sent.';f.reset()}else{s.textContent='Something went wrong. Please try again.'}}).catch(function(){s.textContent='Something went wrong. Please try again.'})})})();
+</script>
+</body>
+</html>
