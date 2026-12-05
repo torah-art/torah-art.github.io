@@ -7,6 +7,8 @@ a{color:inherit}
 img{display:block;max-width:100%;height:auto}
 .wrap{width:min(100% - 32px,1040px);margin-inline:auto}
 .narrow{width:min(100% - 32px,760px);margin-inline:auto}
+/* text measure: about 65-70 characters a line; pictures and videos keep the full column */
+article.narrow>:is(.kicker,h1,.meta,.byline,.lead-line),article.narrow .body>:is(p,h2,h3,h4,h5,h6,blockquote,ul,ol,hr,audio,table,.textimg,.btns,.wt,.note){max-width:560px;margin-left:auto;margin-right:auto}
 header{border-bottom:1px solid var(--rule)}
 h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.2;margin:0}
 .kicker{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
