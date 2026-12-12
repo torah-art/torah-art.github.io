@@ -63,7 +63,7 @@ def esc(x):
     return html.escape(x, quote=True)
 
 
-CUTOVER = '2026-12-12'  # queue rows up to this date were published on one board, with the plain article address
+CUTOVER = '2026-12-11'  # queue rows up to this date were published on one board, with the plain article address
 
 
 def article_rubrics(repo):
