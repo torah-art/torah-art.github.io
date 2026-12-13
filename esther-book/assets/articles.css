@@ -92,8 +92,9 @@ header.hide{transform:translateY(-100%)}
 .acards{display:grid;gap:14px;margin-top:20px}
 @media (min-width:700px){.acards{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1000px){.acards{grid-template-columns:repeat(3,1fr)}}
-.acard{display:flex;flex-direction:column;gap:6px;background:var(--cream);border-radius:var(--r);padding:20px;text-decoration:none;color:var(--ink);border-top:5px solid var(--red);transition:transform .15s,box-shadow .15s}
+.acard{display:flex;flex-direction:column;gap:6px;background:var(--cream);border-radius:var(--r);padding:0 20px 20px;overflow:hidden;text-decoration:none;color:var(--ink);border-top:5px solid var(--red);transition:transform .15s,box-shadow .15s}
 .acard:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(60,20,10,.12)}
+.acard img{width:calc(100% + 40px);max-width:none;margin:0 -20px 8px;aspect-ratio:1200/630;object-fit:cover}
 .acard--blue{border-top-color:var(--blue)}.acard--gold{border-top-color:var(--gold)}
 .acard small{font:600 12px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
 .acard strong{font:600 22px/1.2 var(--serif);color:var(--red-deep)}

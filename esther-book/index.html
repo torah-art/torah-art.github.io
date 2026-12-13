@@ -40,7 +40,7 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html,body{overflow-x:clip}
 body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--sans)}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:var(--red)}
 h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0 0 .5em}
 h2{font-size:clamp(28px,6vw,40px)}
@@ -110,6 +110,7 @@ section{padding:52px 0}
 .spreads{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-top:20px}
 .spread{flex:0 0 min(88%,640px);scroll-snap-align:start}
 .spread__ph{aspect-ratio:2/1;border:2px dashed #d7c3a6;border-radius:var(--r);display:grid;place-items:center;color:var(--muted);background:var(--cream);font-size:15px;text-align:center;padding:12px}
+.spread img{width:100%;border-radius:var(--r);box-shadow:0 8px 22px rgba(60,20,10,.15)}
 .spread figcaption{font-size:15px;color:var(--muted);margin-top:8px}
 .hint{font-size:14px;color:var(--muted)}
 
@@ -133,8 +134,9 @@ section{padding:52px 0}
 .acards{display:grid;gap:14px;margin-top:20px}
 @media (min-width:700px){.acards{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1000px){.acards{grid-template-columns:repeat(3,1fr)}}
-.acard{display:flex;flex-direction:column;gap:6px;background:#fff;border-radius:var(--r);padding:20px;text-decoration:none;color:var(--ink);border-top:5px solid var(--red);transition:transform .15s,box-shadow .15s}
+.acard{display:flex;flex-direction:column;gap:6px;background:#fff;border-radius:var(--r);padding:0 20px 20px;overflow:hidden;text-decoration:none;color:var(--ink);border-top:5px solid var(--red);transition:transform .15s,box-shadow .15s}
 .acard:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(60,20,10,.12)}
+.acard img{width:calc(100% + 40px);max-width:none;margin:0 -20px 8px;aspect-ratio:1200/630;object-fit:cover}
 .acard--blue{border-top-color:var(--blue)}.acard--gold{border-top-color:var(--gold)}
 .acard small{font:600 12px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
 .acard strong{font:600 22px/1.2 var(--serif);color:var(--red-deep)}
@@ -250,12 +252,12 @@ footer h2{color:#fff}
     <h2 id="inside-h">Inside the book</h2>
     <p>The play runs in thirteen scenes: an opening page, eleven spreads and a closing page. Each spread is one scene, with a large picture and a few lines to read aloud.</p>
     <div class="spreads">
-      <figure class="spread"><div class="spread__ph">Pictures from the book · coming soon</div><figcaption>Scene 2 · The king needs a queen</figcaption></figure>
-      <figure class="spread"><div class="spread__ph">Pictures from the book · coming soon</div><figcaption>Scene 4 · Mordechai will not bow</figcaption></figure>
-      <figure class="spread"><div class="spread__ph">Pictures from the book · coming soon</div><figcaption>Scene 7 · Esther goes to the king</figcaption></figure>
-      <figure class="spread"><div class="spread__ph">Pictures from the book · coming soon</div><figcaption>Scene 10 · Haman leads the horse</figcaption></figure>
+      <figure class="spread"><img src="assets/img/spread-02.jpg" alt="The king holds out his sceptre while a boy carries a second crown to Esther on a cushion" width="1600" height="791" loading="lazy"><figcaption>Scene 2 · The king needs a queen</figcaption></figure>
+      <figure class="spread"><img src="assets/img/spread-04.jpg" alt="Everyone bows to the ground before Haman, except Mordechai, who stands upright by the palace gate" width="1600" height="861" loading="lazy"><figcaption>Scene 4 · Mordechai will not bow</figcaption></figure>
+      <figure class="spread"><img src="assets/img/spread-07.jpg" alt="Esther steps forward uninvited and the king holds out his golden sceptre, while the court watches in alarm" width="1600" height="782" loading="lazy"><figcaption>Scene 7 · Esther goes to the king</figcaption></figure>
+      <figure class="spread"><img src="assets/img/spread-10.jpg" alt="Mordechai rides a wooden horse on wheels while a scowling Haman pulls it by the rope and children throw petals" width="1600" height="877" loading="lazy"><figcaption>Scene 10 · Haman leads the horse</figcaption></figure>
     </div>
-    <p class="hint">Swipe sideways to see more scenes.</p>
+    <p class="hint">Swipe sideways to see more scenes. The other nine scenes are in the book.</p>
     <h3 class="bill-h">The programme</h3>
     <ol class="bill"><li><b>1</b><span>The theatre opens</span><i>Opening page</i></li><li><b>2</b><span>The king needs a queen</span><i>Esther 1–2</i></li><li><b>3</b><span>The plot at the king’s gate</span><i>Esther 2:19–23</i></li><li><b>4</b><span>Mordechai will not bow</span><i>Esther 3:1–7</i></li><li><b>5</b><span>The wicked decree</span><i>Esther 3:8–15</i></li><li><b>6</b><span>Mordechai weeps</span><i>Esther 4</i></li><li><b>7</b><span>Esther goes to the king</span><i>Esther 4:15–5:5</i></li><li><b>8</b><span>Haman’s pole</span><i>Esther 5:9–14</i></li><li><b>9</b><span>The sleepless night</span><i>Esther 6:1–5</i></li><li><b>10</b><span>Haman leads the horse</span><i>Esther 6:6–13</i></li><li><b>11</b><span>Esther’s feast</span><i>Esther 6:14–7:10</i></li><li><b>12</b><span>The new decree</span><i>Esther 8</i></li><li><b>13</b><span>Purim</span><i>Esther 9:17–28</i></li></ol>
     <p><a href="scene-by-scene/">Read the scene-by-scene guide for parents</a></p>
@@ -278,11 +280,11 @@ footer h2{color:#fff}
     <h2 id="articles-h">Purim through the ages</h2>
     <p class="lead">The story of Esther did not end in Persia. For centuries it has been played again and again, wherever Jews have lived.</p>
     <div class="acards">
-<a class="acard" href="the-play-performed-again/"><small>The idea of the book</small><strong>A Play Performed Again and Again</strong><span>The idea behind the book: the story of Esther played again and again across the dispersion.</span></a>
-<a class="acard acard--blue" href="and-it-was-turned-around/"><small>Purim in Jewish history</small><strong>“It Was Turned Around”</strong><span>Every turn of the Megillah, and the turns of the same kind in Jewish history.</span></a>
-<a class="acard acard--gold" href="local-purims/"><small>Purim in Jewish history</small><strong>Local Purims</strong><span>Communities that kept a Purim of their own, from Granada in 1038 to Casablanca in 1942.</span></a>
-<a class="acard" href="a-jew-at-court/"><small>Purim in Jewish history</small><strong>A Jew at Court</strong><span>The intercessors who, like Mordechai and Esther, pleaded before the throne.</span></a>
-<a class="acard acard--blue" href="scene-by-scene/"><small>For parents and teachers</small><strong>Thirteen Scenes: A Reading Guide</strong><span>The Bible passage behind each scene, and a question to ask a child.</span></a>
+<a class="acard" href="the-play-performed-again/"><img src="assets/img/card-the-play-performed-again.jpg" alt="" width="600" height="315" loading="lazy"><small>The idea of the book</small><strong>A Play Performed Again and Again</strong><span>The idea behind the book: the story of Esther played again and again across the dispersion.</span></a>
+<a class="acard acard--blue" href="and-it-was-turned-around/"><img src="assets/img/card-and-it-was-turned-around.jpg" alt="" width="600" height="315" loading="lazy"><small>Purim in Jewish history</small><strong>“It Was Turned Around”</strong><span>Every turn of the Megillah, and the turns of the same kind in Jewish history.</span></a>
+<a class="acard acard--gold" href="local-purims/"><img src="assets/img/card-local-purims.jpg" alt="" width="600" height="315" loading="lazy"><small>Purim in Jewish history</small><strong>Local Purims</strong><span>Communities that kept a Purim of their own, from Granada in 1038 to Casablanca in 1942.</span></a>
+<a class="acard" href="a-jew-at-court/"><img src="assets/img/card-a-jew-at-court.jpg" alt="" width="600" height="315" loading="lazy"><small>Purim in Jewish history</small><strong>A Jew at Court</strong><span>The intercessors who, like Mordechai and Esther, pleaded before the throne.</span></a>
+<a class="acard acard--blue" href="scene-by-scene/"><img src="assets/img/card-scene-by-scene.jpg" alt="" width="600" height="315" loading="lazy"><small>For parents and teachers</small><strong>Thirteen Scenes: A Reading Guide</strong><span>The Bible passage behind each scene, and a question to ask a child.</span></a>
     </div>
     <div class="archive"><h3>Purim in the TORAART archive</h3><ul><li><a href="../articles/purim-shpil-exposing-evil.html">Purim-shpil. Exposing Evil</a></li><li><a href="../articles/purim-holy-laughter.html">Purim. Holy Laughter</a></li><li><a href="../articles/purim-tearing-off-the-masks.html">Purim. Tearing Off the Masks</a></li><li><a href="../articles/purim-a-feast-for-the-wrong-jews.html">Purim. A Feast for the “Wrong” Jews?</a></li><li><a href="../articles/purim-2017-all-articles.html">Purim 2017. All Articles</a></li></ul></div>
   </div>
