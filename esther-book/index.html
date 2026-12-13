@@ -45,7 +45,8 @@ a{color:var(--red)}
 h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0 0 .5em}
 h2{font-size:clamp(28px,6vw,40px)}
 h3{font-size:22px}
-p{margin:0 0 1em}
+p{margin:0 0 .8em}
+figure{margin:0}
 .wrap{width:min(100% - 40px,var(--w));margin-inline:auto}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
 
@@ -87,7 +88,7 @@ header.hide{transform:translateY(-100%)}
 @media (min-width:900px){.hero{padding:48px 0 48px}.hero__grid{grid-template-columns:1.05fr 1fr;gap:48px}.hero__txt{text-align:left}.hero p{margin-inline:0}.hero .acts{justify-content:flex-start}}
 
 /* sections */
-section{padding:52px 0}
+section{padding:44px 0}
 .lead{font:500 clamp(21px,4.6vw,27px)/1.4 var(--serif);max-width:30em}
 .two{display:grid;gap:28px;align-items:center}
 @media (min-width:860px){.two{grid-template-columns:1fr 1fr;gap:48px}.two--rev>:first-child{order:2}}
@@ -101,18 +102,30 @@ section{padding:52px 0}
 .cast-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
 .cast-list li{background:#fff;border-radius:var(--r);padding:14px 18px;border-left:5px solid var(--gold)}
 .cast-list b{font:600 20px/1.2 var(--serif);display:block;color:var(--red-deep)}
-.cast-list span{color:var(--muted);font-size:16px}
+.cast-list span{color:var(--muted);font-size:16px;line-height:1.4;display:block}
 .cast .pic{max-width:340px;margin-inline:auto;aspect-ratio:700/1300}
 @media (max-width:859px){.cast .pic{max-width:300px}}
+@media (max-width:600px){.cast .pic{max-width:190px}}
 
 /* spreads */
 .inside{background:#fff}
-.spreads{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-top:20px}
-.spread{flex:0 0 min(88%,640px);scroll-snap-align:start}
+.carousel{position:relative;margin-top:14px}
+.spreads{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.spreads::-webkit-scrollbar{display:none}
+.spread{flex:0 0 100%;margin:0;scroll-snap-align:start}
+.car-btn{position:absolute;top:0;bottom:30px;margin:auto 0;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--red-deep);font:700 26px/1 var(--sans);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);display:grid;place-items:center;z-index:2}
+.car-btn:hover{background:#fff}
+.car-btn[disabled]{opacity:0;pointer-events:none}
+.car-prev{left:10px}.car-next{right:10px}
+.car-bar{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:6px}
+.car-count{font:600 14px/1 var(--sans);color:var(--muted);white-space:nowrap}
+.car-dots{display:flex;gap:6px}
+.car-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:#d7c3a6;cursor:pointer}
+.car-dots button[aria-current]{background:var(--red)}
 .spread__ph{aspect-ratio:2/1;border:2px dashed #d7c3a6;border-radius:var(--r);display:grid;place-items:center;color:var(--muted);background:var(--cream);font-size:15px;text-align:center;padding:12px}
-.spread img{width:100%;border-radius:var(--r);box-shadow:0 8px 22px rgba(60,20,10,.15)}
-.spread figcaption{font-size:15px;color:var(--muted);margin-top:8px}
-.hint{font-size:14px;color:var(--muted)}
+.spread img{width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:var(--r);box-shadow:0 6px 16px rgba(60,20,10,.15)}
+.spread figcaption{font-size:15px;color:var(--muted);margin-top:6px}
+.hint{font-size:14px;color:var(--muted);margin:8px 0 0}
 
 /* parents */
 .cards{display:grid;gap:16px;margin-top:22px}
@@ -121,7 +134,7 @@ section{padding:52px 0}
 .card p:last-child{margin:0}
 
 /* programme */
-.bill-h{margin-top:30px}
+.bill-h{margin-top:22px}
 .bill{list-style:none;padding:0;margin:10px 0 18px;display:grid;gap:0 32px;counter-reset:none}
 @media (min-width:760px){.bill{grid-template-columns:1fr 1fr}}
 .bill li{display:grid;grid-template-columns:32px 1fr auto;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px dotted #d7c3a6}
@@ -146,6 +159,24 @@ section{padding:52px 0}
 .archive ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .archive a{display:inline-block;background:#fff;border-radius:99px;padding:7px 14px;text-decoration:none;color:var(--blue-deep)}
 .archive a:hover{background:var(--gold-soft)}
+
+/* phones: denser reading */
+@media (max-width:600px){
+  body{font-size:16.5px;line-height:1.55}
+  section{padding:30px 0}
+  h2{font-size:27px}
+  .lead{font-size:20px}
+  .two{gap:18px}
+  .cards{gap:12px;margin-top:14px}
+  .card{padding:16px}
+  .cast-list{gap:8px}
+  .cast-list li{padding:10px 14px}
+  .bill li{padding:6px 0}
+  .bill span{font-size:18px}
+  .car-btn{width:38px;height:38px;font-size:22px}
+  .car-prev{left:6px}.car-next{right:6px}
+  .qa summary{padding:12px 0}
+}
 
 /* edition */
 .edition{background:var(--red-deep);color:#fff}
@@ -251,15 +282,20 @@ footer h2{color:#fff}
   <div class="wrap">
     <h2 id="inside-h">Inside the book</h2>
     <p>The play runs in thirteen scenes: an opening page, eleven spreads and a closing page. Each spread is one scene, with a large picture and a few lines to read aloud.</p>
-    <div class="spreads">
-      <figure class="spread"><img src="assets/img/spread-02.jpg" alt="The king holds out his sceptre while a boy carries a second crown to Esther on a cushion" width="1600" height="791" loading="lazy"><figcaption>Scene 2 · The king needs a queen</figcaption></figure>
-      <figure class="spread"><img src="assets/img/spread-04.jpg" alt="Everyone bows to the ground before Haman, except Mordechai, who stands upright by the palace gate" width="1600" height="861" loading="lazy"><figcaption>Scene 4 · Mordechai will not bow</figcaption></figure>
-      <figure class="spread"><img src="assets/img/spread-07.jpg" alt="Esther steps forward uninvited and the king holds out his golden sceptre, while the court watches in alarm" width="1600" height="782" loading="lazy"><figcaption>Scene 7 · Esther goes to the king</figcaption></figure>
-      <figure class="spread"><img src="assets/img/spread-10.jpg" alt="Mordechai rides a wooden horse on wheels while a scowling Haman pulls it by the rope and children throw petals" width="1600" height="877" loading="lazy"><figcaption>Scene 10 · Haman leads the horse</figcaption></figure>
+    <div class="carousel" aria-roledescription="carousel" aria-label="Sample spreads">
+      <div class="spreads" tabindex="0">
+        <figure class="spread"><img src="assets/img/spread-02.jpg" alt="The king holds out his sceptre while a boy carries a second crown to Esther on a cushion" width="1600" height="791" loading="lazy"><figcaption>Scene 2 · The king needs a queen</figcaption></figure>
+        <figure class="spread"><img src="assets/img/spread-04.jpg" alt="Everyone bows to the ground before Haman, except Mordechai, who stands upright by the palace gate" width="1600" height="861" loading="lazy"><figcaption>Scene 4 · Mordechai will not bow</figcaption></figure>
+        <figure class="spread"><img src="assets/img/spread-07.jpg" alt="Esther steps forward uninvited and the king holds out his golden sceptre, while the court watches in alarm" width="1600" height="782" loading="lazy"><figcaption>Scene 7 · Esther goes to the king</figcaption></figure>
+        <figure class="spread"><img src="assets/img/spread-10.jpg" alt="Mordechai rides a wooden horse on wheels while a scowling Haman pulls it by the rope and children throw petals" width="1600" height="877" loading="lazy"><figcaption>Scene 10 · Haman leads the horse</figcaption></figure>
+      </div>
+      <button class="car-btn car-prev" type="button" aria-label="Previous scene">&#8249;</button>
+      <button class="car-btn car-next" type="button" aria-label="Next scene">&#8250;</button>
     </div>
-    <p class="hint">Swipe sideways to see more scenes. The other nine scenes are in the book.</p>
+    <div class="car-bar"><div class="car-dots" role="group" aria-label="Choose a scene"></div><span class="car-count">1 / 4</span></div>
+    <p class="hint">Four of the thirteen scenes. The others are in the book.</p>
     <h3 class="bill-h">The programme</h3>
-    <ol class="bill"><li><b>1</b><span>The theatre opens</span><i>Opening page</i></li><li><b>2</b><span>The king needs a queen</span><i>Esther 1–2</i></li><li><b>3</b><span>The plot at the king’s gate</span><i>Esther 2:19–23</i></li><li><b>4</b><span>Mordechai will not bow</span><i>Esther 3:1–7</i></li><li><b>5</b><span>The wicked decree</span><i>Esther 3:8–15</i></li><li><b>6</b><span>Mordechai weeps</span><i>Esther 4</i></li><li><b>7</b><span>Esther goes to the king</span><i>Esther 4:15–5:5</i></li><li><b>8</b><span>Haman’s pole</span><i>Esther 5:9–14</i></li><li><b>9</b><span>The sleepless night</span><i>Esther 6:1–5</i></li><li><b>10</b><span>Haman leads the horse</span><i>Esther 6:6–13</i></li><li><b>11</b><span>Esther’s feast</span><i>Esther 6:14–7:10</i></li><li><b>12</b><span>The new decree</span><i>Esther 8</i></li><li><b>13</b><span>Purim</span><i>Esther 9:17–28</i></li></ol>
+    <ol class="bill"><li><b>1</b><span>The theatre opens</span><i>Opening page</i></li><li><b>2</b><span>The king needs a queen</span><i>Esther 1:1–2:18</i></li><li><b>3</b><span>The plot at the king’s gate</span><i>Esther 2:19–23</i></li><li><b>4</b><span>Mordechai will not bow</span><i>Esther 3:1–7</i></li><li><b>5</b><span>The wicked decree</span><i>Esther 3:8–15</i></li><li><b>6</b><span>Mordechai weeps</span><i>Esther 4</i></li><li><b>7</b><span>Esther goes to the king</span><i>Esther 4:15–5:5</i></li><li><b>8</b><span>Haman’s pole</span><i>Esther 5:9–14</i></li><li><b>9</b><span>The sleepless night</span><i>Esther 6:1–5</i></li><li><b>10</b><span>Haman leads the horse</span><i>Esther 6:6–13</i></li><li><b>11</b><span>Esther’s feast</span><i>Esther 6:14–7:10</i></li><li><b>12</b><span>The new decree</span><i>Esther 8:1–17</i></li><li><b>13</b><span>Purim</span><i>Esther 9:17–28</i></li></ol>
     <p><a href="scene-by-scene/">Read the scene-by-scene guide for parents</a></p>
   </div>
 </section>
@@ -359,6 +395,12 @@ requestAnimationFrame(function(){setTimeout(function(){document.body.classList.a
 (function(){var h=document.querySelector('header'),y=scrollY;addEventListener('scroll',function(){var n=scrollY;if(n>y+4&&n>120)h.classList.add('hide');else if(n<y-1)h.classList.remove('hide');y=n},{passive:true})})();
 (function(){var f=document.getElementById('contact-author'),s=f.querySelector('.cform__status');f.addEventListener('submit',function(e){e.preventDefault();s.textContent='Sending…';
 fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){if(d.success){s.textContent='Thank you. Your message has been sent.';f.reset()}else{s.textContent='Something went wrong. Please try again.'}}).catch(function(){s.textContent='Something went wrong. Please try again.'})})})();
+(function(){var c=document.querySelector('.carousel');if(!c)return;var t=c.querySelector('.spreads'),f=t.children,pv=c.querySelector('.car-prev'),nx=c.querySelector('.car-next'),cnt=document.querySelector('.car-count'),dots=document.querySelector('.car-dots'),n=f.length,cur=0;
+for(var i=0;i<n;i++){(function(i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Scene '+(i+1)+' of '+n);b.onclick=function(){go(i)};dots.appendChild(b)})(i)}
+function go(i){i=Math.max(0,Math.min(n-1,i));t.scrollTo({left:f[i].offsetLeft-t.offsetLeft,behavior:'smooth'})}
+function upd(){cur=Math.round(t.scrollLeft/t.clientWidth);pv.disabled=cur<=0;nx.disabled=cur>=n-1;cnt.textContent=(cur+1)+' / '+n;[].forEach.call(dots.children,function(d,j){if(j===cur)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')})}
+pv.onclick=function(){go(cur-1)};nx.onclick=function(){go(cur+1)};t.addEventListener('scroll',function(){clearTimeout(t._u);t._u=setTimeout(upd,60)},{passive:true});
+t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});upd()})();
 </script>
 </body>
 </html>
