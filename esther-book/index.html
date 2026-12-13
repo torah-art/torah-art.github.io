@@ -215,14 +215,16 @@ footer h2{color:#fff}
 .fcols a:hover{color:#fff;text-decoration:underline}
 .legal{margin-top:30px;font-size:14px;color:#8f9bb8}
 </style>
+<style id="mnav">.mtog{display:none;width:40px;height:40px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:none;color:#fff;cursor:pointer;align-items:center;justify-content:center;flex:none;padding:0}.mtog svg{width:18px;height:18px}@media (max-width:760px){.mtog{display:inline-flex}header .bar{position:relative}header .nav.open{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:var(--red-deep,#7a1f1f);padding:6px 20px 14px;box-shadow:0 8px 20px rgba(0,0,0,.25)}header .nav.open a{padding:12px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,.15);color:#fff}header .nav.open a:last-child{border-bottom:0}}</style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="wrap bar">
     <a class="logo" href="#top">Esther <span>Takes the Stage</span></a>
-    <nav class="nav" aria-label="Main"><a href="#play">The play</a><a href="#inside">Inside</a><a href="#parents">For parents</a><a href="#articles">Articles</a><a href="#author">Author</a></nav>
+    <nav class="nav" id="mainnav" aria-label="Main"><a href="#play">The play</a><a href="#inside">Inside</a><a href="#parents">For parents</a><a href="#articles">Articles</a><a href="#author">Author</a></nav>
     <a class="btn" href="https://amendesignshop.etsy.com/listing/4639394942/esther-takes-the-stage-a-purim-play-an">Order</a>
+    <button class="mtog" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainnav"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 6h12M3 12h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
   </div>
 </header>
 
@@ -398,5 +400,6 @@ function upd(){cur=Math.round(t.scrollLeft/t.clientWidth);pv.disabled=cur<=0;nx.
 pv.onclick=function(){go(cur-1)};nx.onclick=function(){go(cur+1)};t.addEventListener('scroll',function(){clearTimeout(t._u);t._u=setTimeout(upd,60)},{passive:true});
 t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});upd()})();
 </script>
+<script id="mnavjs">(function(){var b=document.querySelector(".mtog"),n=document.getElementById("mainnav");if(!b||!n)return;var ic=b.innerHTML,x='<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';function set(o){n.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.innerHTML=o?x:ic}b.addEventListener("click",function(){set(!n.classList.contains("open"))});n.addEventListener("click",function(e){if(e.target.tagName=="A")set(false)});document.addEventListener("keydown",function(e){if(e.key=="Escape")set(false)})})();</script>
 </body>
 </html>
