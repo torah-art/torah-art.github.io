@@ -99,13 +99,10 @@ section{padding:44px 0}
 .backdrop .lead{color:var(--gold-soft)}
 .backdrop p{color:#dfe5f3}
 
-.cast-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.cast-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
 .cast-list li{background:#fff;border-radius:var(--r);padding:14px 18px;border-left:5px solid var(--gold)}
 .cast-list b{font:600 20px/1.2 var(--serif);display:block;color:var(--red-deep)}
 .cast-list span{color:var(--muted);font-size:16px;line-height:1.4;display:block}
-.cast .pic{max-width:340px;margin-inline:auto;aspect-ratio:700/1300}
-@media (max-width:859px){.cast .pic{max-width:300px}}
-@media (max-width:600px){.cast .pic{max-width:190px}}
 
 /* spreads */
 .inside{background:#fff}
@@ -263,8 +260,7 @@ footer h2{color:#fff}
 </section>
 
 <section class="cast" aria-labelledby="cast-h">
-  <div class="wrap two two--rev">
-    <div class="pic"><img src="assets/img/cast.jpg" alt="Three of the actors peek out from behind the curtain: the courtier in a blue turban, a boy with a painted beard as Mordechai, and a girl in a gold crown as Esther" loading="lazy" width="700" height="1300"></div>
+  <div class="wrap">
     <div>
       <h2 id="cast-h">The cast</h2>
       <ul class="cast-list">
