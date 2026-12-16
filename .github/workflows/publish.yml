@@ -31,6 +31,8 @@ jobs:
             done=1
           done
           echo "done=$done" >> "$GITHUB_OUTPUT"
+      - name: Point My Etsy Studio to the current holiday
+        run: python3 site/tools/studio_build.py --repo site
       - name: Build the Pinterest rubric feeds
         run: python3 site/tools/build_pin_feeds.py --repo site
       - name: Commit and push
@@ -42,7 +44,7 @@ jobs:
           git config user.name "toraart-bot"; git config user.email "toraart-bot@users.noreply.github.com"
           git add -A
           if ! git diff --cached --quiet; then
-            if [ "${{ steps.pub.outputs.done }}" = "1" ]; then msg="Deferred publication $today"; else msg="Pinterest feeds $today"; fi
+            if [ "${{ steps.pub.outputs.done }}" = "1" ]; then msg="Deferred publication $today"; else msg="Daily update $today"; fi
             git commit -q -m "$msg" && git push -q && pushed=1
           fi
           cd ../sched
