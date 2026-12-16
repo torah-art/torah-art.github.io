@@ -18,8 +18,17 @@
  ],
  "products_intro": "Prints for Tu BiShvat from my AMEN Design studio on Etsy.",
  "products_empty": "The new Tu BiShvat prints are on their way to the shop and will appear here soon. Meanwhile the whole studio is open.",
- "products": [],
+ "products": [
+  {
+   "title": "Shivat HaMinim Pennant: the Seven Species of Israel, personalized",
+   "url": "https://amendesignshop.etsy.com/listing/4384662281/shivat-haminim-pennant-seven-species-of",
+   "img": "https://i.etsystatic.com/49156968/r/il/31bcea/7273733616/il_570xN.7273733616_ewvh.jpg"
+  }
+ ],
  "related": [
-  ["../articles/the-menorah-symbol-of-the-bezalel-school.html", "The Menorah: Symbol of the Bezalel School"]
+  [
+   "../articles/the-menorah-symbol-of-the-bezalel-school.html",
+   "The Menorah: Symbol of the Bezalel School"
+  ]
  ]
 }
