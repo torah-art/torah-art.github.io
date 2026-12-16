@@ -6,12 +6,18 @@ holiday and writes studio/index.html as a copy of the current one: the first hol
 "ends" date) whose last day has not yet passed in Israel. If every holiday has passed, the last
 one stays. The menu item "My Etsy Studio" always points to studio/.
 
+Close holidays: when the next holiday starts within NEXT_DAYS days, studio/index.html gets a
+"Coming next" block with that holiday's prints and a link to its page. The autumn feasts
+(Rosh Hashanah, Yom Kippur, Sukkot, Simchat Torah) share one page, e.g. fall-feasts-2027.json,
+whose "ends" is Simchat Torah.
+
 Run daily by the publish workflow:  python3 tools/studio_build.py --repo <site root>
 """
 import argparse, datetime, glob, html, json, os, re
 from zoneinfo import ZoneInfo
 
 SHOP = 'https://amendesignshop.etsy.com/'
+NEXT_DAYS = 42
 BASE = 'https://torah-art.github.io/'
 CSS = ('<style id="studio-css">'
        '.studio-hero{margin:0 auto 28px;max-width:1240px;padding:0 20px}'
@@ -26,10 +32,12 @@ CSS = ('<style id="studio-css">'
        '.studio .shopbtn{display:inline-block;margin:14px 0 6px;padding:12px 22px;border-radius:999px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none}'
        '.studio .shopbtn:hover{opacity:.9}'
        '.studio .onsite{margin-top:30px}'
+       '.studio .next{margin-top:40px;padding-top:26px;border-top:1px solid rgba(0,0,0,.12)}'
+       '.studio .next .kicker{margin-bottom:4px}'
        '</style>')
 
 
-def render(tpl, d, is_index):
+def render(tpl, d, is_index, nxt=None):
     e = html.escape
     url = f'{BASE}studio/{d["slug"]}.html'
     head_title = f'{d["title"]} · My Etsy Studio · TORAART'
@@ -60,9 +68,27 @@ def render(tpl, d, is_index):
             f'<article class="narrow about-art studio" data-pagefind-body><p class="kicker">My Etsy Studio</p><h1>{e(d["title"])}</h1>'
             f'<div class="body"><p class="when">{e(d["when"])}</p>{body}'
             f'<h2>Prints for the feast</h2>{prods}'
-            f'<p><a class="shopbtn" href="{SHOP}">Visit My Etsy Studio</a></p>{rel}</div></article>\n</main>')
+            f'<p><a class="shopbtn" href="{SHOP}">Visit My Etsy Studio</a></p>{rel}{coming(nxt)}</div></article>\n</main>')
     s = re.sub(r'<main>.*?</main>', lambda m: main, s, count=1, flags=re.S)
     return s
+
+
+def cards(d):
+    e = html.escape
+    return ''.join(
+        f'<a class="prod" href="{e(p["url"])}"><img src="{e(p["img"])}" alt="" loading="lazy">'
+        f'<span>{e(p["title"])}</span><small>View on Etsy</small></a>' for p in d['products'])
+
+
+def coming(n):
+    if not n:
+        return ''
+    e = html.escape
+    out = (f'<section class="next"><p class="kicker">Coming next</p><h2><a href="{n["slug"]}.html">{e(n["title"])}</a></h2>'
+           f'<p class="when">{e(n["when"])}</p>')
+    if n['products']:
+        out += f'<div class="prods">{cards(n)}</div>'
+    return out + f'<p><a href="{n["slug"]}.html">About {e(n["holiday"])} and its prints</a></p></section>'
 
 
 def main():
@@ -81,7 +107,11 @@ def main():
             open(p, 'w').write(out)
     today = datetime.datetime.now(ZoneInfo('Asia/Jerusalem')).date().isoformat()
     cur = next((d for d in data if d['ends'] >= today), data[-1])
-    page = open(os.path.join(root, 'studio', cur['slug'] + '.html')).read()
+    i = data.index(cur)
+    nxt = data[i + 1] if i + 1 < len(data) else None
+    if nxt and (datetime.date.fromisoformat(nxt.get('starts', nxt['ends'])) - datetime.date.fromisoformat(today)).days > NEXT_DAYS:
+        nxt = None
+    page = render(tpl, cur, True, nxt)
     # index.html sits in the same folder, so all relative links stay valid
     p = os.path.join(root, 'studio', 'index.html')
     if not os.path.exists(p) or open(p).read() != page:
