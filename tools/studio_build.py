@@ -31,7 +31,7 @@ CSS = ('<style id="studio-css">'
        '.studio .prod small{color:var(--accent);font-weight:600}'
        '.studio .shopbtn{display:inline-block;margin:14px 0 6px;padding:12px 22px;border-radius:999px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none}'
        '.studio .shopbtn:hover{opacity:.9}'
-       '.studio .onsite{margin-top:30px}'
+       '.studio .onsite{margin-top:30px}@media (max-width:480px){.books-btn .lg{display:none}}'
        '.studio .next{margin-top:40px;padding-top:26px;border-top:1px solid rgba(0,0,0,.12)}'
        '.studio .next .kicker{margin-bottom:4px}'
        '</style>')
@@ -53,6 +53,8 @@ def render(tpl, d, is_index, nxt=None):
     s = re.sub(r'(property="og:image:height" content=")[^"]*', r'\g<1>630', s, count=1)
     s = re.sub(r'(name="twitter:image" content=")[^"]*', lambda m: m.group(1) + f'{BASE}studio/{d["og"]}', s, count=1)
     s = s.replace('</head>', CSS + '\n</head>', 1)
+    # the orange header button leads to the shop here, as on the book sites
+    s = s.replace('<a class="books-btn" href="../articles/../books/index.html">Books</a>', f'<a class="books-btn" href="{SHOP}"><span class=\"lg\">Shop on </span>Etsy</a>', 1)
     if d['products']:
         cards = ''.join(
             f'<a class="prod" href="{e(p["url"])}"><img src="{e(p["img"])}" alt="" loading="lazy">'
