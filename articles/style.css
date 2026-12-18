@@ -240,3 +240,5 @@ a.zoom,.gallery a{cursor:zoom-in}
 .about-art .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--accent)}
 .about-art .btn--main{background:var(--accent);color:#fff}
 .about-art .btn--line{color:var(--accent);background:transparent}
+
+@media (max-width:480px){.books-btn .lg{display:none}}

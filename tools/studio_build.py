@@ -54,7 +54,7 @@ def render(tpl, d, is_index, nxt=None):
     s = re.sub(r'(name="twitter:image" content=")[^"]*', lambda m: m.group(1) + f'{BASE}studio/{d["og"]}', s, count=1)
     s = s.replace('</head>', CSS + '\n</head>', 1)
     # the orange header button leads to the shop here, as on the book sites
-    s = s.replace('<a class="books-btn" href="../articles/../books/index.html">Books</a>', f'<a class="books-btn" href="{SHOP}"><span class=\"lg\">Shop on </span>Etsy</a>', 1)
+    s = re.sub(r'<a class="books-btn" href="[^"]*">.*?</a>', f'<a class="books-btn" href="{SHOP}"><span class="lg">Shop on </span>Etsy</a>', s, count=1)
     if d['products']:
         cards = ''.join(
             f'<a class="prod" href="{e(p["url"])}"><img src="{e(p["img"])}" alt="" loading="lazy">'
