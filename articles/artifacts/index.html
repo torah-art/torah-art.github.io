@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <!-- Google tag (gtag.js) -->
+<script>try{var q=location.search;if(/[?&]notrack=1/.test(q))localStorage.setItem("toraart_notrack","1");if(/[?&]track=1/.test(q))localStorage.removeItem("toraart_notrack");if(localStorage.getItem("toraart_notrack"))window["ga-disable-G-9QB7F62DNB"]=true;}catch(e){}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QB7F62DNB"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
