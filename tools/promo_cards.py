@@ -45,7 +45,7 @@ SKIP = {'bezalel-son-of-light-the-film.html', 'the-voice-of-shofar-the-film.html
 CSS = ('.promo{display:flex;gap:18px;align-items:center;margin:40px 0 8px;padding:18px;border:1px solid rgba(0,0,0,.1);border-radius:10px;background:#faf6ef}'
        '.promo img{width:110px;height:110px;object-fit:cover;border-radius:6px;flex:none}'
        '.promo small{display:block;text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:#b8501c;font-weight:700}'
-       '.promo strong{display:block;font-family:'EB Garamond',Georgia,serif;font-size:22px;color:#13284a;line-height:1.25;margin:2px 0 6px}'
+       '.promo strong{display:block;font-family:"EB Garamond",Georgia,serif;font-size:22px;color:#13284a;line-height:1.25;margin:2px 0 6px}'
        '.promo p{margin:0 0 10px;font-size:15px;line-height:1.45}'
        '.promo .pbtn{display:inline-block;padding:9px 18px;border-radius:999px;background:#b8501c;color:#fff!important;font-weight:600;text-decoration:none!important;font-size:15px}'
        '.promo .pextra{display:block;margin-top:8px;font-size:14px}'
