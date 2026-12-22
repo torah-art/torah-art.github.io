@@ -1,14 +1,14 @@
 # Очередь ручной отправки страниц в Google (Search Console → Проверка URL → Запросить индексирование).
 # Строка с "+ " в начале уже обработана. Каждый день — следующие 9 строк без "+".
-https://torah-art.github.io/books/index.html
-https://torah-art.github.io/articles/bezalel-son-of-light-the-film.html
-https://torah-art.github.io/articles/the-voice-of-shofar-the-film.html
-https://torah-art.github.io/articles/hearing-the-voice-of-the-shofar-the-film-shofar-experience.html
-https://torah-art.github.io/articles/a-direct-hit-on-the-target.html
-https://torah-art.github.io/articles/ben-uri-100-years-of-creative-searching.html
-https://torah-art.github.io/articles/bezalel-one-who-glorifies-god.html
-https://torah-art.github.io/articles/called-to-be-refined-bezalel.html
-https://torah-art.github.io/articles/his-hands-were-faith-exod-17-12.html
++ https://torah-art.github.io/books/index.html
++ https://torah-art.github.io/articles/bezalel-son-of-light-the-film.html
++ https://torah-art.github.io/articles/the-voice-of-shofar-the-film.html
++ https://torah-art.github.io/articles/hearing-the-voice-of-the-shofar-the-film-shofar-experience.html
++ https://torah-art.github.io/articles/a-direct-hit-on-the-target.html
++ https://torah-art.github.io/articles/ben-uri-100-years-of-creative-searching.html
++ https://torah-art.github.io/articles/bezalel-one-who-glorifies-god.html
++ https://torah-art.github.io/articles/called-to-be-refined-bezalel.html
++ https://torah-art.github.io/articles/his-hands-were-faith-exod-17-12.html
 https://torah-art.github.io/articles/pantomime-improvisation-bezalel.html
 https://torah-art.github.io/articles/shavuot-the-feast-of-the-gift-of-freedom.html
 https://torah-art.github.io/articles/the-artist-s-dedication.html
